@@ -26,7 +26,7 @@ evidence actually says, and why people believe it. Never present them as fact.
 - [ ] Ontological reductionism
 - [ ] Stoicism vs Epicureanism
 - [ ] Egocentric predicament
-- [ ] Chronocentric illusion (thinking our era is special)
+- [x] Chronocentric illusion (thinking our era is special) (#14)
 - [ ] The hard problem of consciousness
 - [ ] Qualia
 - [ ] Omphalos hypothesis †
@@ -65,7 +65,7 @@ evidence actually says, and why people believe it. Never present them as fact.
 - [ ] The science of attraction / the psychology of beauty
 - [x] Memory manipulation and false memories (#12)
 - [x] The placebo effect (#08)
-- [ ] Time perception
+- [x] Time perception (#14)
 - [ ] The subconscious mind
 - [x] Déjà vu (#11)
 - [ ] Dreams and lucid dreaming

@@ -1,0 +1,290 @@
+{
+ "number": 14,
+ "date_label": "Tuesday 1 Dec",
+ "read_min": 9,
+ "subject_hook": "Why the 1918 flu got blamed on Spain",
+ "preheader": "Plus: how Spain's 184 seats add up, why OPEC+ can't share the pie, and why time speeds up with age.",
+ "first_sip": "December: the year's last chapter. Write it well.",
+ "footer": "Built from news up to 1 December 2026. Figures come from the linked sources and are rounded. Next Doppio: Friday 4 December, 07:00.",
+ "sections": [
+  {
+   "label": "Markets & Macro",
+   "kind": "this week",
+   "topic": "Markets",
+   "title": "OPEC+ can't agree who pumps what in 2027",
+   "paragraphs": [
+    "OPEC+ met online on Sunday to set each member's oil quota for 2027 and came away with none. The problem is an audit. Independent consultants measured how much every country can really pump, and Iraq, rated at about 4.9 million barrels a day, says that's too low. Kazakhstan disputes its number too. So ministers kept current targets for early 2027, gave the complainers until the end of March to argue with the auditors, and pushed the real decision to 6 June.",
+    "<b>How quotas work:</b> each member's allowed output is worked out from a baseline tied to its capacity. A bigger baseline means a bigger slice of a shared pie, so a dull technical audit is really a fight over market share. <mark>The last member that felt squeezed by its limits, the United Arab Emirates, simply walked out of OPEC in May, which is why nobody shrugs off Iraq's complaint.</mark> Reports say Baghdad has even weighed its own membership, which it denies. Expect five months of quiet haggling."
+   ],
+   "why": {
+    "head": "Why it matters",
+    "text": "A cartel that can't agree on slices is a weaker cartel: worse at cutting together if prices slide, and worse at stopping members who want to pump more. With analysts already warning of a possible supply glut in 2027, that leans towards cheaper oil, and so cheaper petrol in Ljubljana and Marbella, though the Iran war can override all of it."
+   },
+   "sources_label": "Sources",
+   "sources": [
+    {
+     "text": "OPEC: 42nd OPEC and non-OPEC Ministerial Meeting",
+     "url": "https://www.opec.org/pr-detail/2063628-29-november-2026.html"
+    },
+    {
+     "text": "Quartz: OPEC+ delays 2027 output decisions to June",
+     "url": "https://qz.com/opec-delays-2027-oil-output-decisions-june-113026"
+    },
+    {
+     "text": "Al Jazeera: UAE leaves OPEC in blow to oil cartel",
+     "url": "https://www.aljazeera.com/news/2026/4/28/uae-leaves-opec-and-opec"
+    }
+   ],
+   "questions": [
+    "How does OPEC+ decide how much oil each member is allowed to pump?",
+    "Why would a country fight for a bigger quota than it can currently produce?",
+    "Why does a divided oil cartel usually mean lower oil prices?"
+   ]
+  },
+  {
+   "label": "World",
+   "kind": "this week",
+   "topic": "World",
+   "title": "Spain swings right: how 184 seats add up",
+   "paragraphs": [
+    "Spain voted on Sunday and turned right. On the Interior Ministry's provisional count, as reported by Euronews and CNBC, the conservative Partido Popular (PP) won 132 of 350 seats and the hard-right Vox 52. Together that is 184, past the 176 needed for a majority. The Socialists took 116. Pedro Sánchez conceded and has quit as party leader.",
+    "<b>How the maths works:</b> Spain doesn't hold one national race but 52, one per province plus Ceuta and Melilla. Each province starts with two seats, and seats are shared out by the d'Hondt formula: divide each party's votes by 1, 2, 3 and so on, and hand seats to the biggest numbers. <mark>In small provinces that rounding favours the biggest parties, so a few points of national vote can become a lot of seats.</mark> Next, the new Congress meets in December and votes on a prime minister. PP leader Alberto Núñez Feijóo needs 176 votes in the first round, or just more yes than no in the second. If nobody wins within two months of the first vote, Spain votes again."
+   ],
+   "why": {
+    "head": "Why it matters",
+    "text": "Feijóo cannot reach 176 without Vox, so whatever Vox asks for, whether ministries or policy, will shape the next government. Reports say Feijóo prefers outside support while Vox wants cabinet posts. Until a prime minister is invested, Spain runs on a caretaker government, so big policy changes on housing, migration or tax wait for the deal."
+   },
+   "sources_label": "Sources",
+   "sources": [
+    {
+     "text": "Euronews: Spain's Popular Party wins election, secures majority with Vox",
+     "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox"
+    },
+    {
+     "text": "CNBC: Sánchez defeat signals rightward shift",
+     "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html"
+    },
+    {
+     "text": "Al Jazeera: Spain swings to the right, handing Vox kingmaker role",
+     "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power"
+    }
+   ],
+   "questions": [
+    "How does the d'Hondt method turn votes into seats in each Spanish province?",
+    "Why do small provinces give larger parties more seats than their national vote share suggests?",
+    "How does an investiture vote work in Spain, and what happens if it fails?"
+   ]
+  },
+  {
+   "label": "AI Build",
+   "kind": "build",
+   "topic": "AI Build",
+   "title": "Build a 2026 “wrapped” page for each client",
+   "figs": [
+    {
+     "n": "Easy",
+     "t": "One prompt, one sheet"
+    },
+    {
+     "n": "1 evening",
+     "t": "For the template"
+    },
+    {
+     "n": "$0 extra",
+     "t": "If you already pay for Claude Pro"
+    }
+   ],
+   "paragraphs": [
+    "<b>The idea:</b> It's December, and everyone's apps are about to tell them how great their year was. Do the same for your clients. One scrolling page each: what you made together, how many logos, pages and posts shipped, the best before-and-after, a favourite moment, and a quiet line about 2027. <mark>It's a thank-you card that doubles as a rebooking nudge.</mark> And it shows off your design eye better than any invoice ever will.",
+    "<b>How to build it:</b>"
+   ],
+   "bullets": [
+    "<b>Simplest:</b> List your 2026 jobs in a Google Sheet (client, project, date, deliverables, one highlight). Download it as a CSV and attach it to a Claude chat. Ask for a “year-wrapped” scrolling page for one client, in your fonts and colours. Then click Share and pick “Anyone with the link”. That option is on Pro, Max and Ultra, and most viewers won't need a Claude account.",
+    "<b>Better:</b> Ask Claude to put all the client details in one small block at the top of the page. Next client? Duplicate the page, swap the block, add two or three hero images exported from Figma. Leave out fees and anything private, because a public link can be found by anyone who has it.",
+    "<b>Next level:</b> Rebuild the design once in Framer, with a CMS collection called “Clients”, so every client gets their own page from one template. Framer's free plan publishes on a Framer subdomain with its banner; a custom domain needs a paid plan, so hang it off your existing site if you can."
+   ],
+   "why": {
+    "head": "Could you sell it?",
+    "text": "Maybe as an add-on to a retainer, or as a year-in-review for villa agencies to send their owners. Honestly, its real value is keeping your own clients warm and booking 2027 work. Charge for it once you've done three and know how long they take."
+   },
+   "questions": [
+    "How do you share a Claude artifact with anyone who has the link?",
+    "How do you download a Google Sheet as a CSV file?",
+    "How do you create a page for each item in a Framer CMS collection?"
+   ]
+  },
+  {
+   "label": "Medicine",
+   "kind": "recent research",
+   "topic": "Medicine",
+   "title": "Short walks beat one long walk for blood sugar",
+   "paragraphs": [
+    "A riddle for desk workers. Two groups walk briskly for 45 minutes a day, five days a week, for six weeks. Same minutes, roughly the same calories. One group does it in one go. The other splits it into short bouts that break up long spells of sitting. In a small randomised trial of 30 inactive adults, published in <i>Obesity</i> on 18 November, the splitters came out ahead. <mark>Their share of time with blood sugar in the target range rose from 82% to 94%, while the one-walk group slipped from 89% to 80%.</mark>",
+    "The twist: the gain came mainly from fewer dips below range, not from lower peaks. And neither pattern improved insulin sensitivity, a key measure in the trial. The limits are real. Thirty people is tiny, six weeks is short, there was no non-walking group and food was not tracked. Everyone was overweight and sat for over six hours a day, so this is not a healthy-adult sample. Whether it lowers diabetes risk is, for now, speculation. Still, getting up for a few minutes costs nothing."
+   ],
+   "why": {
+    "head": "Why it matters",
+    "text": "If you sit most of the day, how you spread your walking may matter, not just how much you do. Breaking up sitting is cheap and easy to try, but it adds to proper exercise rather than replacing it. General information, not medical advice."
+   },
+   "sources_label": "Sources",
+   "sources": [
+    {
+     "text": "Pinto, Bergouignan et al., Obesity (2026)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43046703/"
+    },
+    {
+     "text": "Medical News Today (2026)",
+     "url": "https://www.medicalnewstoday.com/articles/short-walking-breaks-may-offer-advantage-blood-sugar-management"
+    },
+    {
+     "text": "Fox 5 New York (2026)",
+     "url": "https://www.fox5ny.com/news/five-minute-walks-beat-one-45-minute-walk-steadier-blood-sugar-study-finds"
+    }
+   ],
+   "questions": [
+    "What does 'time in range' mean on a continuous glucose monitor?",
+    "Why might breaking up long periods of sitting affect blood sugar differently from one longer walk?",
+    "What is insulin sensitivity, and why do researchers measure it?"
+   ]
+  },
+  {
+   "label": "History",
+   "kind": "explained",
+   "topic": "History",
+   "title": "Why the 1918 flu got blamed on Spain",
+   "paragraphs": [
+    "In 1918 the countries fighting the First World War censored bad news to protect morale. Spain was neutral, so its papers reported a nasty flu freely. It hit Madrid in late May, and King Alfonso XIII soon fell ill too. <mark>To readers abroad, the one country talking about the flu looked like the country that started it.</mark>",
+    "Spaniards disagreed. Some called it the ‘French flu’. Madrid joked about the ‘Naples soldier’ (<i>soldado de Nápoles</i>), after a catchy song from a hit zarzuela of the day. Where it really began is still unknown. The main theories point to army camps in Kansas, a British base at Étaples in France, or China. None is proven.",
+    "The toll was staggering. The CDC estimates about 500 million people, a third of humanity, caught it and at least 50 million died. Other studies range from about 17 million to 100 million. In 2015 the WHO asked scientists to stop naming new diseases after places, and cited ‘Spanish flu’ as a name to avoid."
+   ],
+   "why": {
+    "head": "Why it matters",
+    "text": "Disease names stick, and they can pin blame on the wrong people. The ‘Spanish’ flu is a reminder that whoever reports a problem loudest isn’t necessarily its source."
+   },
+   "sources_label": "More",
+   "sources": [
+    {
+     "text": "CDC: 1918 Pandemic (H1N1 virus)",
+     "url": "https://archive.cdc.gov/www_cdc_gov/flu/pandemic-resources/1918-pandemic-h1n1.html"
+    },
+    {
+     "text": "WHO: Best practices for naming new human infectious diseases",
+     "url": "https://www.who.int/news-room/detail/08-05-2015-who-issues-best-practices-for-naming-new-human-infectious-diseases"
+    },
+    {
+     "text": "Journal of Translational Medicine: The site of origin of the 1918 pandemic",
+     "url": "https://link.springer.com/article/10.1186/1479-5876-2-3"
+    }
+   ],
+   "questions": [
+    "Why did wartime censorship make Spain look like the source of the 1918 flu?",
+    "Where do scientists think the 1918 flu pandemic actually started?",
+    "Why does the WHO avoid naming new diseases after places?"
+   ]
+  },
+  {
+   "label": "Science",
+   "kind": "explained",
+   "topic": "Science",
+   "title": "Why time flies with age and crawls in a crisis",
+   "paragraphs": [
+    "An old idea, the proportion theory, says each year is a smaller slice of your life: a fifth of a five-year-old’s, a fiftieth of a 50-year-old’s. Neat, but the evidence is thin. A better-supported idea is about memory. New experiences leave more memories, and we judge past time by how much we recall. Writer Claudia Hammond calls this the ‘holiday paradox’: a trip flies by, yet feels long looking back. Adult routine leaves fewer markers, so the years seem to shrink.",
+    "And danger? In 2007 neuroscientist David Eagleman dropped volunteers 31 metres into a net, a fall of about 2.5 seconds. They judged their own fall about a third longer than other people’s. But numbers flashing too fast to read on a wrist display stayed unreadable mid-fall. <mark>Time didn’t slow down for them; their memory of it got richer.</mark>",
+    "A milder lab version is the ‘oddball effect’: in a run of identical images, a surprising one seems to last longer. Why is still debated. ‘Try new things to stretch your years’ is sensible advice, but it’s an inference from this research, not a proven fix."
+   ],
+   "why": {
+    "head": "Why it matters",
+    "text": "Your sense of time is built by memory, not read off a clock. That means routine and novelty quietly shape how long your life feels."
+   },
+   "sources_label": "More",
+   "sources": [
+    {
+     "text": "PLoS ONE: Does time really slow down during a frightening event?",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2110887/"
+    },
+    {
+     "text": "Scientific American: Why does time fly as we get older?",
+     "url": "https://www.scientificamerican.com/article/why-does-time-fly-as-we-get-older/"
+    }
+   ],
+   "questions": [
+    "Why does time seem to pass faster as people get older?",
+    "Does time really slow down during a frightening event?",
+    "What is the oddball effect in time perception?"
+   ]
+  },
+  {
+   "label": "Mental Model",
+   "kind": "explained",
+   "topic": "Mental model",
+   "title": "Chronocentrism: why now always feels like the hinge",
+   "paragraphs": [
+    "Chronocentrism is the quiet belief that our own era is the special one. The best, the worst, or the turning point. The name dates from the 1970s, but the habit is ancient. Every generation thinks the young are ruined and the end is near.",
+    "Take the famous line about children who \"love luxury\" and \"contradict their parents\", usually pinned on Socrates. He never said it. It is a 1907 paraphrase by a Cambridge student, Kenneth John Freeman, summing up Greek grumbles about youth. <mark>Even our complaint that things are uniquely bad turns out to be a hand-me-down.</mark> Psychologists see the same bias aimed at ourselves. In a 2013 <i>Science</i> study of more than 19,000 people, Quoidbach, Gilbert and Wilson found we admit we changed a lot in the past decade, yet expect to change little in the next. They called it the end of history illusion.",
+    "A handy corrective is the Lindy effect. Albert Goldman coined it in 1964, joking about comedians at Lindy's deli in New York. Benoit Mandelbrot gave it maths, and Nassim Taleb stretched it in <i>Antifragile</i>: the longer a book or idea has lasted, the longer it will probably last."
+   ],
+   "why": {
+    "head": "Why it matters",
+    "text": "When something feels unprecedented, ask how often people have said that before. Check the long-run numbers before the headline, and give extra weight to ideas that have already survived a few centuries."
+   },
+   "sources_label": "More",
+   "sources": [
+    {
+     "text": "Quote Investigator: Misbehaving children in ancient times",
+     "url": "https://quoteinvestigator.com/2010/05/01/misbehave/"
+    },
+    {
+     "text": "Quoidbach, Gilbert & Wilson, The end of history illusion (Science, 2013)",
+     "url": "https://www.science.org/doi/10.1126/science.1229294"
+    }
+   ],
+   "questions": [
+    "What is chronocentrism, and who coined the term?",
+    "What did the 2013 'end of history illusion' study by Quoidbach, Gilbert and Wilson find?",
+    "How does the Lindy effect work, and how did it get its name?"
+   ]
+  },
+  {
+   "label": "Philosophy",
+   "topic": "Philosophy",
+   "quote": "In fine, I have written my work, not as an essay which is to win the applause of the moment, but as a possession for all time.",
+   "cite": "Thucydides, History of the Peloponnesian War, Book I, 22.4 · c. 400 BC · trans. Richard Crawley",
+   "paragraphs": [
+    "Thucydides was an Athenian general who lost a battle, was exiled, and spent twenty years writing up the war between Athens and Sparta. Here he explains his method. No myths, no crowd-pleasing tales, just what happened. His bet was that human nature does not change much, so the past is a guide to what comes next. <mark>He wrote for readers he would never meet, and 2,400 years later we are still reading him.</mark> It is a neat rebuke to chronocentrism: our troubles are rarely as new as they feel."
+   ],
+   "sources_label": "Read it",
+   "sources": [
+    {
+     "text": "Thucydides, History of the Peloponnesian War I.22 (Crawley), Perseus/Scaife",
+     "url": "https://fgh.perseids.org/read/greekLit/tlg0003/tlg001/perseus-eng6/1.22.2-1.22.4"
+    }
+   ],
+   "questions": [
+    "Why did Thucydides call his history 'a possession for all time'?",
+    "How did Thucydides' approach to history differ from that of Herodotus?"
+   ]
+  },
+  {
+   "label": "Mind Challenge",
+   "kind": "lateral · medium",
+   "topic": "Puzzle",
+   "previous_answer": "<b>His son</b>. He has no brothers, so “my father's son” is himself. So the line means “that man's father is me”, which makes the man in the portrait his son.",
+   "puzzle": "A man walks into a bar and asks the barman for a glass of water. The barman pulls out a gun and points it at him. The man says “thank you” and walks out happy. Why?",
+   "hint": "Hint: the man had a small, annoying problem, and both the water and the gun were meant to fix it. Answer in Friday's Doppio.",
+   "questions": [
+    "Give me a hint for the riddle about the man who asks for water and the barman pulls a gun, without the answer",
+    "Give me another classic lateral-thinking riddle of medium difficulty"
+   ]
+  },
+  {
+   "label": "One-liner for dinner",
+   "topic": "Trivia",
+   "oneliner": "In the 1830s Americans could buy tomato pills. An Ohio doctor, John Cook Bennett, hailed the tomato as a cure for indigestion and diarrhoea, sparking a craze for \"tomato extract\" pills, some of which turned out to contain no tomato at all.",
+   "cite": "Atlas Obscura · Hektoen International",
+   "questions": [
+    "What was the 1830s tomato pill craze in the United States?",
+    "Who was John Cook Bennett, and what did he claim about tomatoes?"
+   ]
+  }
+ ]
+}
