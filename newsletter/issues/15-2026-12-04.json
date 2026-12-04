@@ -1,0 +1,316 @@
+{
+ "number": 15,
+ "date_label": "Friday 4 Dec",
+ "read_min": 10,
+ "subject_hook": "The quiet trick behind Buffett",
+ "preheader": "Plus: why the ECB may hike anyway, how trains set the world's clocks, and the sentence maths can't prove.",
+ "first_sip": "Friday rule: the inbox can wait. The coffee can't.",
+ "footer": "Built from news up to 4 December 2026. Figures come from the linked sources and are rounded. Next Doppio: Tuesday 8 December, 07:00.",
+ "sections": [
+  {
+   "label": "Markets & Macro",
+   "kind": "this week",
+   "topic": "Markets",
+   "title": "Inflation fell. The ECB may raise rates anyway",
+   "paragraphs": [
+    "Eurostat's flash estimate on Tuesday put euro-area inflation at 3.7% in November, down from 4.0% in October and below the 3.9% economists expected. It is the first fall after four monthly rises. Energy did most of the cooling: still 18.1% dearer than a year ago because of the Iran war, but down from 21%. Core inflation, which leaves out energy, food, alcohol and tobacco, slipped to 2.4% from 2.6%. Good news, then. Yet markets still expect the European Central Bank, which has raised its deposit rate twice this year to 2.5%, to add another quarter point on 17 December.",
+    "<b>How a rate hike works:</b> the ECB can't make oil cheaper. A higher rate makes borrowing dearer and saving more tempting, so people and firms spend a little less, and that slowly cools the prices set at home: wages, services, rents. It takes a year or two to bite. So the bank cares less about this month's petrol bill and more about whether the energy shock is seeping into everything else, the so-called second-round effects. <mark>A December hike would be aimed not at today's 3.7%, but at the inflation of 2027.</mark> Commerzbank calls November's dip temporary and expects core inflation to rise again next year as dearer energy works its way into other prices."
+   ],
+   "why": {
+    "head": "Why it matters",
+    "text": "One falling number is not the signal; the slow-moving parts are. Watch core and services inflation, because that is what the ECB is steering by. For anyone with a variable-rate loan linked to Euribor, the rate tracks where markets think the ECB is heading, so a hike that is already expected is mostly priced in. The surprise would be a pause."
+   },
+   "sources_label": "Sources",
+   "sources": [
+    {
+     "text": "investingLive: Eurozone November preliminary CPI 3.7% vs 3.9% expected",
+     "url": "https://investinglive.com/news/eurozone-november-preliminary-cpi-3-7-vs-3-9-y-y-expected/"
+    },
+    {
+     "text": "Irish Times: Euro zone inflation eases but December rate hike still likely",
+     "url": "https://www.irishtimes.com/business/2026/12/01/euro-zone-inflation-eases-but-december-rate-hike-still-likely/"
+    },
+    {
+     "text": "Commerzbank: Euro area, inflation rate declines temporarily",
+     "url": "https://www.commerzbank.de/group/newsroom/publications/261201-eb-euro-area-e.html"
+    }
+   ],
+   "questions": [
+    "Why do central banks like the ECB watch core inflation more closely than headline inflation?",
+    "What are second-round effects of an energy price shock, and how do they spread to wages and services?",
+    "How does an ECB interest rate decision feed through to Euribor and variable-rate mortgages?"
+   ]
+  },
+  {
+   "label": "Business",
+   "kind": "this week",
+   "topic": "Business",
+   "title": "How Buffett ran on other people's money",
+   "paragraphs": [
+    "Warren Buffett died on 1 December, aged 96, Berkshire Hathaway said. He had already handed the chief executive's job to Greg Abel at the start of 2026, and the chair to his son Howard in September, so nothing changes at the top. His Berkshire stake, worth more than $150 billion, goes to four family foundations to be given away over the next few years. Every obituary mentions the failing textile mill he turned into a giant. The engine that did it gets less airtime.",
+    "<b>How float works:</b> An insurer collects premiums today and pays claims later, sometimes years later. The cash sitting in between is called float. It isn't the insurer's money, but it can invest it in the meantime. In 1967 Buffett bought National Indemnity, an Omaha insurer, for $8.6 million, and got roughly $20 million of float to invest with it. If premiums cover claims and costs, that money is free; Berkshire says its cost of float was negative this year, so it was effectively paid to hold it. <mark>Money that costs nothing and keeps rolling over, as new premiums replace old claims, is the quiet trick behind Berkshire.</mark> By 30 September its float stood at about $178.5 billion."
+   ],
+   "why": {
+    "head": "Why it matters",
+    "text": "Float is only a gift if you price risk honestly. Plenty of insurers pay out more in claims and costs than they collect, which turns cheap money into expensive debt. Buffett's real edge was the discipline to write less business when prices were silly. Berkshire's underwriting profit fell sharply in the third quarter, so how Abel handles that discipline without Buffett watching is the test to follow."
+   },
+   "sources_label": "Sources",
+   "sources": [
+    {
+     "text": "The Hill: Former Berkshire Hathaway CEO Warren Buffett dies",
+     "url": "https://thehill.com/business/6252610-warren-buffett-dies-berkshire-hathaway/"
+    },
+    {
+     "text": "Berkshire Hathaway Form 10-Q, third quarter 2026 (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001067983/000119312526452412/brka-20260930.htm"
+    },
+    {
+     "text": "Enterprising Investor: How Buffett acquired National Indemnity",
+     "url": "https://enterprising-investor.com/national-indemnity-acquisition/"
+    }
+   ],
+   "questions": [
+    "What is insurance float, and why did Warren Buffett call it so valuable to Berkshire Hathaway?",
+    "How did Berkshire Hathaway change from a textile mill into an insurance-led conglomerate?",
+    "What is an insurer's combined ratio, and how does it decide whether float is cheap or expensive?"
+   ]
+  },
+  {
+   "label": "AI Build",
+   "kind": "learn this weekend",
+   "topic": "AI Build",
+   "title": "Let Claude build frames straight inside Figma",
+   "figs": [
+    {
+     "n": "Medium",
+     "t": "Easy to connect, a knack to steer"
+    },
+    {
+     "n": "2-3 hours",
+     "t": "One rainy afternoon"
+    },
+    {
+     "n": "$0 extra",
+     "t": "Writing is free while Figma's beta lasts"
+    }
+   ],
+   "paragraphs": [
+    "<b>The idea:</b> Figma has an official MCP server, and Claude can plug into it as a connector. Until recently that meant Claude could only look: read a frame, list its styles, turn it into code. Now it can also draw. Its write-to-canvas tool builds and edits real frames, components, variables and auto layout in your file. <mark>The trick worth learning is not the button, it's briefing Claude to build with your own components and variables, so the result looks like your work rather than a generic template.</mark> For villa sites, think three layout options for a listing page before your coffee goes cold.",
+    "<b>How to learn it:</b>"
+   ],
+   "bullets": [
+    "<b>Simplest:</b> Add Figma from Claude's connectors directory and sign in to your Figma account. Start read-only: paste a link to a frame and ask, “List every colour and text style here that isn't a variable or a library style.” It's a free design-system audit, and it teaches you how Claude sees your file. Read calls are capped by plan and seat, generously on paid seats and tightly on the free Starter plan.",
+    "<b>Better:</b> Duplicate a page so you're playing in a copy, then ask Claude to build: “Using only my components and colour variables, make a villa listing page in a new frame: hero, six-photo grid, key facts, map, enquiry form. Use auto layout.” Writing needs a Full seat. Figma says the feature is free during the beta and will later become usage-based and paid, with no prices published yet.",
+    "<b>Next level:</b> Move to Claude Code and install Figma's official plugin, which bundles the MCP settings with ready-made Agent Skills such as figma-use (still in beta). Then write your own short skill in plain English: your grid, spacing steps, layer-naming rules and how a listing page is ordered. Every frame Claude builds after that follows your house style without being reminded."
+   ],
+   "why": {
+    "head": "Could you sell it?",
+    "text": "Not on its own: it's a speed tool, and every designer will have it soon. What you sell is the output, more options sooner, and a tidy file a developer can pick up. Two honest cautions: check its work like a junior's, and don't build a fixed-price offer on it until Figma names the beta's eventual price."
+   },
+   "questions": [
+    "How does the Figma MCP server's write-to-canvas feature work, and which Figma seats can use it?",
+    "What are the Figma MCP server's rate limits for each Figma plan and seat type?",
+    "How do you write a custom Agent Skill that tells Claude how to design in Figma?"
+   ]
+  },
+  {
+   "label": "Medicine",
+   "kind": "recent research",
+   "topic": "Medicine",
+   "title": "Born later, forgetting later",
+   "paragraphs": [
+    "Some rare good news about getting old. A University of Oslo team pooled about 783,000 memory tests from roughly 219,000 people in five long-running ageing studies in the US and Europe, some followed for up to 30 years. Published in <i>Nature Medicine</i> on 17 November, it compared people of the same age born in different decades. <mark>Those born later reached old age with better memory and then lost it more slowly, a 'double dividend' in the authors' words.</mark> Each later decade of birth brought clearly better odds of keeping memory stable. The hippocampus, the brain's memory hub, also shrank more slowly.",
+    "Earlier research found that the risk of dementia at any given age has been falling in Europe and the US, by roughly 13% per decade in one 2020 analysis. The authors argue their double dividend could plausibly explain that, but it is an inference, not a measurement. The limits are real. It is observational, so it cannot say what caused the gains; the team points to more schooling, better nutrition, childhood conditions and health care. The results are generation-wide averages from wealthy Western countries. People whose memory fell fastest were likelier to drop out, which can flatter the picture. And the trend may not last."
+   ],
+   "why": {
+    "head": "Why it matters",
+    "text": "How your memory ages is not fixed by biology alone: it shifted noticeably within a single century as living conditions changed. The likely drivers, such as education, nutrition and health care, are things people and societies can influence. General information, not medical advice."
+   },
+   "sources_label": "Sources",
+   "sources": [
+    {
+     "text": "Fjell, Walhovd et al., Nature Medicine (2026)",
+     "url": "https://www.nature.com/articles/s41591-026-04759-y"
+    },
+    {
+     "text": "University of Oslo research news (2026)",
+     "url": "https://www.uio.no/english/research/research-news/articles/2026/less-dementia-in-new-generations.html"
+    },
+    {
+     "text": "Nature news (2026)",
+     "url": "https://www.nature.com/articles/d41586-026-03783-9"
+    }
+   ],
+   "questions": [
+    "Why has the age-specific rate of dementia fallen in Europe and the US since the 1980s?",
+    "What does the hippocampus do, and why does it tend to shrink with age?",
+    "Which dementia risk factors does the Lancet Commission on dementia consider modifiable?"
+   ]
+  },
+  {
+   "label": "History",
+   "kind": "explained",
+   "topic": "History",
+   "title": "How railways set the world's clocks",
+   "paragraphs": [
+    "Before trains, time was local. Every town set its clocks by the sun, so noon came when the sun stood highest. Bristol ran about ten minutes behind London, and nobody minded, because no stagecoach was quick enough to notice. Railways changed that. A timetable with a slightly different noon at every stop is a recipe for confusion, and on a busy line, danger. So in November 1840 the Great Western Railway put all its stations on London time. Other companies followed, and by 1848 nearly all of Britain's railways ran on Greenwich time.",
+    "Towns did not all go quietly. Bristol held out until 1852, and its Corn Exchange clock still has two minute hands, one for local time and one for London, a little over ten minutes apart. Parliament only made Greenwich time the legal time across Great Britain in 1880, forty years after the Great Western's switch.",
+    "America had it worse. By the early 1880s its railways juggled dozens of separate time standards: counts range from about 50 to nearly 70. The railways' own body, the General Time Convention, approved a plan of four zones in October 1883, worked up by its secretary, William F. Allen. At noon on 18 November 1883 stations reset their clocks, and places in the eastern part of each zone saw noon twice: the 'day of two noons'. Congress gave the zones legal force only in 1918. <mark>Time zones weren't handed down by governments: they were a railway timetable fix that the law adopted decades later.</mark>"
+   ],
+   "why": {
+    "head": "Why it matters",
+    "text": "Standards often come from whoever feels the pain of chaos first, not from whoever has the authority. The law usually arrives later, to bless what already works."
+   },
+   "sources_label": "More",
+   "sources": [
+    {
+     "text": "Network Rail: 180 years of railway time",
+     "url": "https://www.networkrail.co.uk/stories/180-years-of-railway-time/"
+    },
+    {
+     "text": "Linda Hall Library: Time standardization and the railroads",
+     "url": "https://www.lindahall.org/experience/digital-exhibitions/the-transcontinental-railroad/08-time-standardization/"
+    },
+    {
+     "text": "Library of Congress: A brief history of standardized time zones in the US",
+     "url": "https://blogs.loc.gov/law/2024/11/whose-time-is-it-anyway-a-brief-history-of-standardized-time-zones-in-the-united-states/"
+    }
+   ],
+   "questions": [
+    "Why does the Corn Exchange clock in Bristol have two minute hands?",
+    "How did American railroads create time zones on 18 November 1883?",
+    "Why did Britain's railways adopt Greenwich time decades before it became law in 1880?"
+   ]
+  },
+  {
+   "label": "Science",
+   "kind": "explained",
+   "topic": "Science",
+   "title": "Gödel: what maths can't prove about itself",
+   "paragraphs": [
+    "In the 1920s the German mathematician David Hilbert had a plan: write all of mathematics as fixed axioms and rules, then prove, by simple and safe reasoning, that it could never contradict itself. On 8 September 1930, in Königsberg, he ended a speech with: 'Wir müssen wissen, wir werden wissen.' We must know, we shall know. The day before, at a round table in the same city, a young Viennese logician, Kurt Gödel, had quietly announced the result that would sink the plan. The paper followed in 1931.",
+    "His trick was to make arithmetic talk about itself. Gödel gave every formula and proof a code number, so statements about numbers could double as statements about proofs. Then he built a sentence that says, in effect, 'This sentence cannot be proved in this system.' If the system proved it, it would prove a falsehood. So, if the system is sound, the sentence is true but unprovable there. First theorem: any consistent rule system strong enough for basic arithmetic leaves statements it can neither prove nor disprove. The second follows: such a system cannot prove its own consistency. <mark>No fixed set of rules can capture every truth of arithmetic, and none can vouch for its own reliability.</mark>",
+    "What it does not say: that maths is broken, or that nothing can be known. 'Unprovable' always means unprovable in one particular system. Add Gödel's sentence as a new axiom and the stronger system has a fresh blind spot. Nor does it prove that minds beat machines; that argument borrows Gödel's prestige, not his proof."
+   ],
+   "why": {
+    "head": "Why it matters",
+    "text": "Gödel showed that proof has limits that cleverness cannot remove. The same self-reference idea soon let Alan Turing show that no program can decide, for every program, whether it will ever stop."
+   },
+   "sources_label": "More",
+   "sources": [
+    {
+     "text": "Stanford Encyclopedia of Philosophy: Gödel's Incompleteness Theorems",
+     "url": "https://plato.stanford.edu/entries/goedel-incompleteness/"
+    },
+    {
+     "text": "Stanford Encyclopedia of Philosophy: Hilbert's Program",
+     "url": "https://plato.stanford.edu/archives/spr2022/entries/hilbert-program/"
+    },
+    {
+     "text": "MAA: David Hilbert's radio address, Königsberg 1930",
+     "url": "https://maa.org/book/export/html/326610"
+    }
+   ],
+   "questions": [
+    "What was Hilbert's programme in the foundations of mathematics, and how did Gödel's theorems affect it?",
+    "How does Gödel numbering let arithmetic make statements about its own proofs?",
+    "What are the most common misuses of Gödel's incompleteness theorems?"
+   ]
+  },
+  {
+   "label": "Mental Model",
+   "kind": "explained",
+   "topic": "Mental model",
+   "title": "Construal level: why far things look simple",
+   "paragraphs": [
+    "Construal level theory, from the psychologists Yaacov Trope and Nira Liberman, says the further something is from you, the more abstractly you think about it. Distance can be time, place, other people or plain unlikelihood. Far away, you see the why. Up close, you see the how. In a 1998 study, people picturing an action in the distant future tended to describe locking a door as “securing the house”. For the near future, it was more often “putting a key in the lock”. Far off, they weighed how desirable a plan was. Close up, how doable. Hence the talk you cheerfully accept for next spring and curse the week before.",
+    "Distance from yourself works too. In 2014 Igor Grossmann and Ethan Kross ran three experiments with 693 people and found they reasoned more wisely about a friend's problem than their own. <mark>When people were asked to step back and view their own problem as an outsider would, the gap disappeared.</mark>",
+    "A caveat. A 2026 registered replication with 11,775 people in 27 countries found the distance effects much smaller than the originals; for time, barely above zero. Its authors call that a critical challenge for the theory, and some critics dispute their methods. Treat it as a handy lens, not a law."
+   ],
+   "why": {
+    "head": "Why it matters",
+    "text": "Use the zoom on purpose. Stuck on a decision? Step back: ask why, or what you would tell a friend. Making a promise for next year? Step in: picture the actual Tuesday it lands on, and check the calendar as if it were next week."
+   },
+   "sources_label": "More",
+   "sources": [
+    {
+     "text": "Trope & Liberman, Construal-level theory of psychological distance (Psychological Review, 2010)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3152826"
+    },
+    {
+     "text": "Grossmann & Kross, Exploring Solomon's paradox (Psychological Science, 2014)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24916084/"
+    },
+    {
+     "text": "Calderon et al., Four tests of construal-level theory: a registered report (preprint)",
+     "url": "https://openaccess.city.ac.uk/id/eprint/36132/"
+    }
+   ],
+   "questions": [
+    "What is construal level theory, as proposed by Yaacov Trope and Nira Liberman?",
+    "What did Grossmann and Kross's 2014 study on Solomon's paradox find about self-distancing?",
+    "What did the large multi-lab registered replication of construal level theory, published in 2026, find?"
+   ]
+  },
+  {
+   "label": "Philosophy",
+   "topic": "Philosophy",
+   "quote": "Whoever shall represent to his fancy, as in a picture, that great image of our mother nature, in her full majesty and lustre … whoever shall observe himself in that figure, and not himself but a whole kingdom, no bigger than the least touch or prick of a pencil in comparison of the whole, that man alone is able to value things according to their true estimate and grandeur.",
+   "cite": "Michel de Montaigne, Essays, Book I, ch. 25 (“Of the Education of Children”) · 1580s · trans. Charles Cotton (1685)",
+   "paragraphs": [
+    "Montaigne retired to a tower on his estate near Bordeaux in 1571 and invented a new kind of writing: the essay, French for “an attempt”. In this one he is advising how to bring up a boy. Don't stuff him with facts, he says. Send him out into the world, among other people and countries, so he learns to see himself at the right size. <mark>Only someone who has seen how small he is can judge what is truly big.</mark> It is construal level theory four centuries early: zoom out, and the petty things shrink while the important ones stay put."
+   ],
+   "sources_label": "Read it",
+   "sources": [
+    {
+     "text": "Montaigne, Of the Education of Children (Cotton translation), HyperEssays",
+     "url": "https://hyperessays.net/cotton/book/I/chapter/25/"
+    }
+   ],
+   "questions": [
+    "What does Montaigne recommend in his essay 'Of the Education of Children'?",
+    "Why did Michel de Montaigne call his writings 'essais', and how did he invent the essay as a form?"
+   ]
+  },
+  {
+   "label": "Mind Challenge",
+   "kind": "math · medium",
+   "topic": "Puzzle",
+   "previous_answer": "<b>Hiccups</b>. The man had hiccups and asked for a glass of water to cure them. The barman spotted the problem and pulled out the gun to give him a fright instead. The shock scared the hiccups away, so he no longer needed the water, thanked him and left happy.",
+   "puzzle": "Two trains start 100 km apart on the same track and head towards each other, each at 50 km/h. At the same moment a fly leaves the front of one train and flies at 75 km/h to the other. As soon as it gets there it turns round and flies back, and it keeps zigzagging between the two trains until they meet. How far does the fly travel in total?",
+   "hint": "Hint: don't add up the zigzags. Ask how long the fly is in the air. Answer in Tuesday's Doppio.",
+   "questions": [
+    "Give me a hint for the 'fly between two trains' maths puzzle, without the answer",
+    "Give me another medium-difficulty maths puzzle that has a clever shortcut"
+   ]
+  },
+  {
+   "label": "One-liner for dinner",
+   "topic": "Trivia",
+   "oneliner": "Fredric Baur, the chemist who designed the Pringles can, was so proud of it that when he died in 2008, aged 89, his family did as he'd asked and buried some of his ashes in one.",
+   "cite": "Time · Associated Press (via NBC News)",
+   "questions": [
+    "Who was Fredric Baur, and how did he design the Pringles can?",
+    "Why are Pringles sold in a tube rather than a bag?"
+   ]
+  },
+  {
+   "label": "Book of the week",
+   "kind": "Fridays",
+   "topic": "Book",
+   "title": "<i>Pale Blue Dot</i>, by Carl Sagan",
+   "paragraphs": [
+    "On 14 February 1990, Voyager 1 was about 6 billion km from home when it turned its camera back and took one last look. At Carl Sagan's urging, NASA had agreed to the shot. Earth came out as a speck about a tenth of a pixel wide, sitting in a stray beam of sunlight. Sagan's 1994 book starts there and widens out: a tour of the planets we have visited, a history of how each new discovery knocked us further from the centre of things, and an argument for why we should keep going. <mark>The view from far away is the best case for humility that anyone has ever photographed.</mark> His prose is generous and clear, and the famous “That's here. That's home. That's us.” passage still lands."
+   ],
+   "why": {
+    "head": "Read it if",
+    "text": "you liked today's idea of zooming out, and want the most literal and most moving version of it."
+   },
+   "questions": [
+    "How and why did Voyager 1 take the Pale Blue Dot photograph in 1990?",
+    "What is Carl Sagan's argument in his 1994 book Pale Blue Dot?",
+    "How far away is Voyager 1 from Earth today, and is it still sending data?"
+   ]
+  }
+ ]
+}

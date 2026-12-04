@@ -8,7 +8,7 @@ Fringe or contested topics (marked †) are covered evidence-first: explain the 
 evidence actually says, and why people believe it. Never present them as fact.
 
 ## Logic, maths and the limits of knowing
-- [ ] Gödel's incompleteness theorems
+- [x] Gödel's incompleteness theorems (#15)
 - [ ] Syllogism
 - [ ] Formal vs informal fallacy
 - [ ] Amphiboly
@@ -46,7 +46,7 @@ evidence actually says, and why people believe it. Never present them as fact.
 - [ ] Do animals have minds?
 
 ## Psychology and people
-- [ ] Construal level theory
+- [x] Construal level theory (#15)
 - [x] Heuristics (#06)
 - [ ] Implicit bias
 - [ ] Liminal space
