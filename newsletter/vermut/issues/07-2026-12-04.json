@@ -1,0 +1,295 @@
+{
+ "number": 7,
+ "date_label": "Friday 4 Dec",
+ "read_min": 7,
+ "subject_hook": "€16m, a castle and no flats",
+ "preheader": "Plus: luxury sales tripled in five years, PP and Vox count to 184, and the Marbella Arena changes hands.",
+ "one_line": "A castle scheme led back to the coast, the vote handed the right a majority, and the luxury market looked back on five big years.",
+ "footer": "Built from news up to 4 December 2026. Figures come from the linked sources and are rounded. Next Vermut: Friday 11 December, 17:00.",
+ "sections": [
+  {
+   "label": "Château scheme",
+   "kind": "the long story",
+   "topic": "Chateau de La Cazine fraud Halcyon Barrasford Bird Marbella",
+   "title": "A French castle, 6–10% a year and a buyback at 150%: the scheme that ran through the Costa del Sol",
+   "figs": [
+    {"n": "€2.5m", "t": "What the château cost in 2010"},
+    {"n": "~€16m", "t": "Believed moved offshore"},
+    {"n": "300–400", "t": "Estimated investors, most outside France"}
+   ],
+   "paragraphs": [
+    "In 2010 two British businessmen bought the Château de La Cazine, in central France, for €2.5 million. They sold shares in apartments to be built inside it, promising <b>6–10% a year</b> and a buyback at <b>150% after ten years</b>. The pitch reached the coast: an estate agency in their names was registered in Estepona in 2019, a second company in Torremolinos in 2020, and a showcase event was held at La Sala in Marbella in 2017.",
+    "No apartment was ever delivered. <mark>French investigators believe the works never really started and that about €16 million went offshore.</mark> The château was searched with Europol in March 2025 and seized that October. One partner was detained in Marbella in April on a European warrant, and in November both were charged in Bordeaux with organised fraud and money laundering, with bail set at €250,000 and €800,000. They deny planning a fraud. A trial could be three to four years away, and the Spanish companies are not reported as part of the French case."
+   ],
+   "why": {
+    "head": "What it means here",
+    "text": "Fixed high returns plus a guaranteed buyback is the classic shape of a scheme that pays early investors with later investors' money. When a client brings you a 'guaranteed yield' product, ask who holds the title, where the money sits and what happens if the buyback is called."
+   },
+   "sources": [
+    {"text": "The Olive Press: château fraud and a Marbella arrest", "url": "https://www.theolivepress.es/spain-news/2026/12/03/chateau-ponzi-brits-marbella/"},
+    {"text": "Área Costa del Sol: a castle, €40m and hundreds of investors", "url": "https://www.areacostadelsol.com/estepona/un-castillo-40-millones-de-euros-y-cientos-de-inversores-la-presunta-estafa-internacional-que-conduce-hasta-marbella/"}
+   ],
+   "questions": [
+    "How do guaranteed-return and buyback property schemes work, and what are the warning signs?",
+    "How can a buyer check who owns a Spanish company and who its directors are?"
+   ],
+   "blog": {
+    "title": "Guaranteed returns: how to spot a property scheme before it spots you",
+    "angle": "Use the château case to explain the mechanics, list the red flags, and give a short checklist for investors offered fixed yields or buybacks on the coast."
+   }
+  },
+  {
+   "label": "Luxury market",
+   "kind": "numbers",
+   "topic": "Drumelia Market Pulse 2026-2027 luxury sales Marbella Benahavís Estepona",
+   "title": "Sales over €1m tripled in five years, says Drumelia's Market Pulse",
+   "figs": [
+    {"n": "342 → 1,041", "t": "€1m+ sales, 2020 vs 2025"},
+    {"n": "€13.5bn", "t": "Value of 5,738 sales since 2020"},
+    {"n": "64%", "t": "Foreign buyers in 2025"}
+   ],
+   "paragraphs": [
+    "Drumelia's Market Pulse 2026–2027, built on Registradores and Notariado data, made the local press this week. Sales above €1 million in Marbella, Benahavís and Estepona rose from 342 in 2020 to 1,041 in 2025. Since January 2020 there have been 5,738 such sales worth about €13.5 billion, including 93 above €10 million.",
+    "The first half of 2026 shows the turn. <mark>Sales rose 6.7% to 559, but their value fell 4.9%, and the gap between asking and final price widened from 3.6% in 2022 to 8.1%.</mark> Marbella East went from 47 sales to 237 in five years. Foreign buyers made up 64% of 2025 sales, close to 85% in Benahavís. The report expects a calm 2027 and a recovery from 2028."
+   ],
+   "why": {
+    "head": "What it means here",
+    "text": "More deals at lower values and wider discounts: buyers have more room to negotiate than in 2022. Pricing a listing right from day one matters more than it has for years."
+   },
+   "sources": [
+    {"text": "Área Costa del Sol: luxury sales triple in five years", "url": "https://www.areacostadelsol.com/costa-del-sol/vivienda-lujo-dispara-costa-sol-triplica-ventas-cinco-anos/"},
+    {"text": "El Periódico de Marbella: €13,500m in the Golden Triangle", "url": "https://www.elperiodicodemarbella.com/la-venta-de-vivienda-de-lujo-moviliza-13-500-millones-en-el-triangulo-de-oro/"}
+   ],
+   "questions": [
+    "How are Registradores and Notariado property statistics collected, and how do they differ?",
+    "Why has Marbella East grown so fast as a luxury market since 2020?"
+   ],
+   "blog": {
+    "title": "Five years of luxury sales in Marbella, Benahavís and Estepona",
+    "angle": "Summarise the Market Pulse in plain words for clients, with the key charts, what the widening discount means for buyers and sellers, and the 2027–2029 outlook."
+   }
+  },
+  {
+   "label": "Election",
+   "kind": "spain",
+   "topic": "Elecciones generales 29N 2026 resultados PP Vox gobierno",
+   "title": "PP and Vox reach 184 seats. What a new government could change",
+   "figs": [
+    {"n": "132", "t": "PP seats"},
+    {"n": "52", "t": "Vox seats"},
+    {"n": "79.5%", "t": "Turnout, up 9 points"}
+   ],
+   "paragraphs": [
+    "Sunday's election gave the PP 132 seats, the PSOE 116 and Vox 52, with turnout at 79.5%. Together PP and Vox have 184, above the 176 needed for a majority, and the two parties are talking about a government. Reports point to an investiture in January, but no date is set.",
+    "<mark>Feijóo has pledged to undo the 10% VAT on holiday lets that started on Tuesday, so it may not last long.</mark> Housing rules for rentals and foreign buyers could also change in 2027. Until a new law passes, the current rules apply."
+   ],
+   "why": {
+    "head": "What it means here",
+    "text": "A right-wing majority is generally read as friendlier to investors and holiday lets. Clients waiting for the VAT to go should still charge and declare it until the law actually changes."
+   },
+   "sources": [
+    {"text": "The Objective: 29-N results, seats and turnout", "url": "https://theobjective.com/espana/politica/2026-11-29/resultados-elecciones-generales-espana-escanos-votos-29-n/"},
+    {"text": "Euro Weekly News: what a PP–Vox government could mean for expats", "url": "https://euroweeklynews.com/2026/11/30/pp-vox-expats-what-this-new-government-could-mean-for-foreign-residents-in-spain/"}
+   ],
+   "questions": [
+    "What have PP and Vox proposed on housing, holiday lets and foreign buyers?",
+    "How does an investiture vote work in Spain, and what happens if it fails?"
+   ],
+   "blog": {
+    "title": "Spain has voted. What it means for Marbella property in 2027",
+    "angle": "The result, the likely government, and a practical view on holiday-let VAT, rental rules and foreign buyers. Update it after the investiture."
+   }
+  },
+  {
+   "label": "Marbella Arena",
+   "kind": "deals",
+   "topic": "Marbella Arena Puerto Banús compra hotel residencia estudiantes",
+   "title": "The old Puerto Banús bullring gets a new owner, after a court fight",
+   "figs": [
+    {"n": "40", "t": "Rooms in the planned boutique hotel"},
+    {"n": "100+", "t": "Beds in a student residence"},
+    {"n": "€50m+", "t": "Total investment claimed"}
+   ],
+   "paragraphs": [
+    "On 27 November the company that runs the Marbella Arena, the former Puerto Banús bullring, completed the purchase of the building. It had a lease with an option to buy, which the owner refused to honour. The company sued in 2023, a Marbella court ordered the sale in October 2025, and the ruling became final in February.",
+    "The operator plans three phases. The first, an auditorium and bowling alley, is already built. <mark>The second, worth €24 million, is a 40-room boutique hotel and a student residence with more than 100 beds.</mark> No planning licence for the hotel or residence has been reported yet."
+   ],
+   "why": {
+    "head": "What it means here",
+    "text": "A purchase option in a lease can be worth enforcing, even years later. A student residence in Puerto Banús also points to a growing year-round population of international schools and universities."
+   },
+   "sources": [
+    {"text": "Marbella24horas: the operator becomes the owner", "url": "https://www.marbella24horas.es/local/la-explotadora-del-marbella-arena-se-convierte-en-la-empresa-propietaria-43979"},
+    {"text": "Euro Weekly News: hotel and student residence planned", "url": "https://euroweeklynews.com/2026/11/30/marbella-arena-plans-40-room-boutique-hotel-and-student-residence-in-puerto-banus/"}
+   ],
+   "questions": [
+    "How does a lease with an option to buy (arrendamiento con opción de compra) work in Spain?",
+    "What is the history of the Puerto Banús bullring?"
+   ],
+   "blog": {
+    "title": "Rent now, buy later: how purchase options work in Spanish property",
+    "angle": "Explain lease-with-option contracts, using the Marbella Arena case, and when they suit buyers and sellers on the coast."
+   }
+  },
+  {
+   "label": "Overruns",
+   "kind": "town hall",
+   "topic": "Marbella estadio atletismo sobrecoste biblioteca San Pedro",
+   "title": "The athletics stadium costs 40% more, and still can't host official meets",
+   "figs": [
+    {"n": "€11.2m → €15.8m", "t": "Athletics stadium contract"},
+    {"n": "+29%", "t": "San Pedro library overrun"}
+   ],
+   "paragraphs": [
+    "The athletics stadium in Nueva Andalucía was awarded in November 2025 for €11.2 million. A change signed on 23 November adds €4.5 million, about 40%, for extra works and unforeseen conditions. Announced in 2022 for summer 2023, the works only restarted in January.",
+    "<mark>Because the central area is artificial grass, the stadium can't be approved for official athletics with throwing events.</mark> The San Pedro library, at El Arquillo, is also running 29% over, at more than €4.5 million. Separately, the council has split the plot for the new football stadium so it can be handed to the Marbella FC foundation; the building licence waits for private funding."
+   ],
+   "why": {
+    "head": "What it means here",
+    "text": "Public works near a property rarely arrive on time or on budget. When a sale leans on a new facility, check the contract stage, not the press release."
+   },
+   "sources": [
+    {"text": "Marbella24horas: athletics stadium overrun of €4.5m", "url": "https://www.marbella24horas.es/local/el-estadio-de-atletismo-de-marbella-tendra-un-sobrecoste-de-4-5-millones-44002"},
+    {"text": "Marbella24horas: San Pedro library overrun", "url": "https://www.marbella24horas.es/local/las-obras-de-la-biblioteca-de-san-pedro-se-disparan-con-un-29-de-sobrecoste-43980"},
+    {"text": "Marbella24horas: plot split for the new stadium", "url": "https://www.marbella24horas.es/local/el-ayuntamiento-separa-la-parcela-para-el-nuevo-estadio-de-marbella-43998"}
+   ],
+   "questions": [
+    "How are public contract modifications regulated in Spain, and what limits apply?",
+    "What sports facilities are planned in Marbella over the next few years?"
+   ],
+   "blog": {
+    "title": "New facilities in Marbella: what is really being built, and when",
+    "angle": "A tracker-style post on the stadiums, library and other public works, with status, cost and realistic dates. Refresh it every few months."
+   }
+  },
+  {
+   "label": "Old town",
+   "kind": "heritage",
+   "topic": "Casco antiguo Marbella Conjunto Histórico BIC solicitud",
+   "title": "Three groups ask the Junta to protect Marbella's old town as a whole",
+   "paragraphs": [
+    "On Wednesday the heritage group Cilniana, Marbella Activa and Ecologistas Malaka asked the Junta to start the process of declaring the old town and its historic extensions a Conjunto Histórico, a protected heritage area. Today, they say, protection only covers 50 m around individual monuments.",
+    "They also warn about a proposed change to the town's planning rules that would relax works in some parts of the centre, and want the whole medieval wall, about 1,000 m, mapped. <mark>The council says the decision is the Junta's, and the Junta has said it will study the request.</mark>"
+   ],
+   "why": {
+    "head": "What it means here",
+    "text": "A Conjunto Histórico label protects the old town's character, which supports values, but it also means stricter rules and slower licences for works on any house inside it. Worth telling clients buying to renovate."
+   },
+   "sources": [
+    {"text": "Marbella24horas: request to declare the old town a Conjunto Histórico", "url": "https://www.marbella24horas.es/local/piden-a-la-junta-declarar-conjunto-historico-el-casco-antiguo-de-marbella-43991"}
+   ],
+   "questions": [
+    "What does a Bien de Interés Cultural (BIC) designation mean for owners in Andalucía?",
+    "How much of Marbella's medieval wall survives, and where can you see it?"
+   ],
+   "blog": {
+    "title": "Buying in Marbella's old town: charm, rules and renovation",
+    "angle": "What protection applies today, what a Conjunto Histórico would change, and how to plan a renovation in the casco antiguo."
+   }
+  },
+  {
+   "label": "AVE",
+   "kind": "transport",
+   "topic": "AVE Málaga Madrid vuelta diciembre 2026 marcha en blanco",
+   "title": "The AVE may be back for the long weekend, with fewer trains",
+   "paragraphs": [
+    "Adif began repairs on the line on 21 November. Rail sources quoted in the press expect test runs in early December and a restart around 6 or 7 December, but Adif has given no official date. Renfe, Iryo and Ouigo have all pointed to 13 December for tickets.",
+    "<mark>When trains return there will be fewer departures each day, mostly in the late afternoon, to allow longer night maintenance.</mark> Coastal hotels already blame the closure for a quieter winter."
+   ],
+   "why": {
+    "head": "What it means here",
+    "text": "Plan December viewings from Madrid on flights until a train is actually running, and treat 13 December as the realistic date."
+   },
+   "sources": [
+    {"text": "El Debate: the AVE has a date, with fewer trains", "url": "https://www.eldebate.com/espana/andalucia/malaga/20261127/ave-malagamadrid-tiene-fecha-volver-menos-trenes-puente-horizonte_485541.html"},
+    {"text": "Área Costa del Sol: hotels blame the AVE for a quieter winter", "url": "https://www.areacostadelsol.com/costa-del-sol/hoteles-costa-sol-senalan-falta-ave-invierno-menos-turistas/"}
+   ],
+   "questions": [
+    "What is a 'marcha en blanco' and why is it needed before a line reopens?",
+    "How much has the AVE closure cost Costa del Sol tourism?"
+   ],
+   "blog": {
+    "title": "Madrid to Marbella after the AVE returns",
+    "angle": "Updated door-to-door times, the new timetable and tips for clients travelling from Madrid. Publish once the first trains run."
+   }
+  },
+  {
+   "label": "Jobs",
+   "kind": "economy",
+   "topic": "Paro Marbella noviembre 2026 mejor dato desde 2006",
+   "title": "Marbella's best November for jobs since 2006",
+   "paragraphs": [
+    "Registered unemployment rose slightly in November, as it does every autumn, but at 6,714 people it is the lowest November figure since 2006. The council says unemployment has fallen about 15% over the last two years.",
+    "<mark>It is a better picture than September and October, when the town lost nearly 3,800 jobs as the summer ended.</mark> Tourism was weaker in October, with fewer visitors and overnight stays."
+   ],
+   "why": {
+    "head": "What it means here",
+    "text": "Low unemployment keeps local demand for rentals and first homes strong, and makes staff harder to find for property management and services."
+   },
+   "sources": [
+    {"text": "Ayuntamiento de Marbella: best November since 2006", "url": "https://www.marbella.es/actualidad/noticias/marbella-registra-el-mejor-dato-de-desempleo-en-un-mes-de-noviembre-desde-el-ano-2006-con-una-reduccion-del-paro-de-un-15-por-ciento-en-los-dos-ultimos-ejercicios.html"},
+    {"text": "Marbella24horas: a weak October for tourism", "url": "https://www.marbella24horas.es/turismo/bajan-los-turistas-y-las-pernoctaciones-en-un-flojo-octubre-en-marbella-43987"}
+   ],
+   "questions": [
+    "How is registered unemployment (paro registrado) measured in Spain?",
+    "Which sectors employ the most people in Marbella?"
+   ],
+   "blog": {
+    "title": "Living and working in Marbella: the local economy in numbers",
+    "angle": "Jobs, seasons, salaries and what they mean for renters and buyers who plan to live here year-round."
+   }
+  },
+  {
+   "label": "Río Real",
+   "kind": "works",
+   "topic": "Río Real Marbella renovación accesibilidad",
+   "title": "Río Real gets an €800,000 makeover",
+   "paragraphs": [
+    "The council is renovating the Río Real area in the east of the municipality, with more than €800,000 for accessibility and pedestrian safety.",
+    "<mark>East Marbella is where the luxury market has grown fastest: €1m+ sales there rose from 47 in 2020 to 237 in 2025, according to Drumelia's Market Pulse.</mark> Public spending on pavements and crossings follows the people."
+   ],
+   "why": {
+    "head": "What it means here",
+    "text": "Streets that are pleasant to walk lift values in mixed areas like Río Real, close to the beach and the golf. A good detail to mention to buyers looking east."
+   },
+   "sources": [
+    {"text": "Ayuntamiento de Marbella: Río Real renovation", "url": "https://www.marbella.es/actualidad/noticias/el-ayuntamiento-ejecuta-un-proyecto-de-renovacion-y-modernizacion-integral-en-la-zona-de-rio-real-que-incluye-actuaciones-de-mejora-de-la-accesibilidad-y-la-seguridad-peatonal.html"}
+   ],
+   "questions": [
+    "What are the main neighbourhoods of East Marbella, and how do they differ?",
+    "Why has East Marbella grown so quickly as a luxury market?"
+   ],
+   "blog": {
+    "title": "East Marbella: the area that grew fastest",
+    "angle": "A neighbourhood guide from Río Real to Cabopino, with prices, what is changing and who is buying."
+   }
+  },
+  {
+   "label": "What's on",
+   "kind": "next week",
+   "topic": "Marbella Estepona Benahavís Navidad diciembre 2026 eventos",
+   "title": "Markets, zambombas and the long weekend",
+   "bullets": [
+    "<b>Sat 5 Dec:</b> Cudeca charity sale in Benahavís (10:00–14:30), the El Ingenio nativity scene opens, and \"El barbero de Picasso\" at the Teatro Ciudad de Marbella.",
+    "<b>Sun 6 Dec:</b> Constitution Day. Charity Christmas market in the Alameda park (10:00–17:30), ADANA Christmas fayre at Estepona's fairground (10:00–16:00), zambomba in Leganitos, and the Carrera del Kilo in San Pedro at 17:00.",
+    "<b>Mon 7 Dec:</b> Cuarteto Cantabile at the Iglesia de la Encarnación.",
+    "<b>Tue 8 Dec:</b> Immaculate Conception holiday, with a chocolatada and nativity scene in Divina Pastora.",
+    "<b>Fri 11 to Sun 13 Dec:</b> <mark>\"La Plaza\" Christmas market at Pinares de Elviria, 18:00–22:30, and again 18–20 December.</mark> Ibérica Jazz at the Teatro Ciudad on Friday.",
+    "<b>Sun 13 Dec:</b> Bach-Marbella organ festival at the Iglesia de la Encarnación, and the expected date for AVE tickets."
+   ],
+   "sources": [
+    {"text": "Euro Weekly News: Marbella charity market on Sunday", "url": "https://euroweeklynews.com/2026/12/01/christmas-gifts-home-baked-sweets-and-a-good-cause-marbellas-charity-market-is-on-this-sunday/"},
+    {"text": "Euro Weekly News: ADANA Christmas fayre in Estepona", "url": "https://euroweeklynews.com/2026/11/30/adana-christmas-fayre-is-back-bringing-festive-family-fun-to-estepona-on-december-6/"},
+    {"text": "Euro Weekly News: Elviria Christmas market", "url": "https://euroweeklynews.com/2026/11/27/marbellas-christmas-markets-are-looking-for-makers-could-your-festive-treats-warm-the-town-this-december/"}
+   ],
+   "questions": [
+    "Why are 6 and 8 December holidays in Spain, and what is the 'puente de diciembre'?",
+    "What is a zambomba, and where are the best ones around Marbella?"
+   ],
+   "blog": {
+    "title": "December in Marbella: markets, music and the long weekend",
+    "angle": "A short seasonal guide for clients and residents, with dates and places for the first half of December."
+   }
+  }
+ ]
+}
